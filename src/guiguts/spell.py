@@ -870,7 +870,6 @@ class LanguageFinder:
             checker_entry.text_range.start
         )
         end_mark = LanguageFinderDialog.mark_from_rowcol(checker_entry.text_range.end)
-        "ab".split()
         lang_include = (
             preferences.get(PrefKey.LANGUAGE_FINDER_INCLUDE).strip().split("+")[0]
         )
